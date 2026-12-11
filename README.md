@@ -1,5 +1,7 @@
 # Tharun Kumar — AI/ML Engineer Portfolio
 
+Live App - https://ai-portfolio-chatbot-five.vercel.app
+
 A responsive React + Vite portfolio built from the supplied resume.
 
 ## Run locally
